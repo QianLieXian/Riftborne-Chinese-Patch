@@ -2,7 +2,7 @@
 
 **Riftborne 汉化补丁下载**，适用于 Steam 游戏 **Riftborne 12.06（Windows 64 位）**。目前简体中文覆盖率约 **88%（估算）**，仍有英文、漏译和术语不一致。补丁包含中文文本及终端显示修正，适用于已有的游戏安装目录。
 
-**[下载 Riftborne 汉化补丁 ZIP](https://github.com/QianLieXian/Riftborne-Chinese-Patch/releases/latest/download/Riftborne-12.06-zh-CN-v1.zip)** · [查看 GitHub Releases 和兼容版本](https://github.com/QianLieXian/Riftborne-Chinese-Patch/releases) · [提交汉化问题](https://github.com/QianLieXian/Riftborne-Chinese-Patch/issues/new/choose)
+**[下载 Riftborne 汉化补丁 ZIP](https://github.com/QianLieXian/Riftborne-Chinese-Patch/releases/download/v12.06-zh.1/Riftborne-12.06-zh-CN-v1.zip)** · [查看 GitHub Releases 和兼容版本](https://github.com/QianLieXian/Riftborne-Chinese-Patch/releases) · [提交汉化问题](https://github.com/QianLieXian/Riftborne-Chinese-Patch/issues/new/choose)
 
 ## 安装汉化补丁
 
