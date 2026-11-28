@@ -1,0 +1,25 @@
+name: 漏译、错译或显示问题
+description: 每条 Issue 提一个问题，方便逐条核对和补译。
+title: "[汉化] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 游戏和补丁版本
+      placeholder: 如游戏 12.06，补丁 v12.06-zh.1
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 出现问题的界面
+      placeholder: 如基地 → 选项 → 游戏设置
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: 原文、现象和截图
+      description: 写明屏幕上的文字、如何复现，并附截图或建议译法（如有）。
+    validations:
+      required: true
